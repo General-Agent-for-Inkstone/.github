@@ -1,4 +1,4 @@
-
+<img src="./inkstone-avatar.png" alt="书生·端砚小组头像" width="112">
 
 # 书生·端砚通用 Agent 平台小组
 
